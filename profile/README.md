@@ -63,4 +63,8 @@ Every repository in **Yajur-Veda** upholds five non-negotiable vows:
 
 <sub>**Yajur-Veda (यजुर्वेद)** · Open-Source AI Research & Engineering · [Contributing](https://github.com/Yajur-Veda/.github/blob/main/CONTRIBUTING.md) · [Code of Conduct](https://github.com/Yajur-Veda/.github/blob/main/CODE_OF_CONDUCT.md) · [Security](https://github.com/Yajur-Veda/.github/blob/main/SECURITY.md)</sub>
 
+<br/>
+
+<sub>Created with ❤️ by [shubhranshgupta](https://shubhransh.is-a.dev)</sub>
+
 </div>
