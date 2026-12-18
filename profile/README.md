@@ -65,6 +65,6 @@ Every repository in **Yajur-Veda** upholds five non-negotiable vows:
 
 <br/>
 
-<sub>Created with ❤️ by [shubhranshgupta](https://shubhransh.is-a.dev)</sub>
+<sub>Created with ❤️ by [Shubhransh Gupta](https://shubhransh.is-a.dev)</sub>
 
 </div>
