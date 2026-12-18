@@ -1,0 +1,6 @@
+{
+  "name": "SmokeCode AI PR Review",
+  "description": "Standard Yajur-Veda CI workflow running SmokeCode AI PR review before merging.",
+  "iconName": "octicon shield-check",
+  "categories": ["Continuous integration", "Code quality"]
+}

@@ -1,0 +1,18 @@
+name: Smoke Code AI PR Review
+
+on:
+  pull_request:
+    types: [opened, synchronize, reopened]
+  issue_comment:
+    types: [created]
+
+jobs:
+  smoke-code:
+    if: |
+      github.event_name == 'pull_request' ||
+      (github.event_name == 'issue_comment' && github.event.issue.pull_request && (contains(github.event.comment.body, '/smoke') || contains(github.event.comment.body, '@smoke-code')))
+    uses: Yajur-Veda/.github/.github/workflows/smoke-code-reusable.yml@main
+    with:
+      test-command: 'npm test'
+      deep: 'true'
+    secrets: inherit
