@@ -1,0 +1,219 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 380" width="1200" height="380" role="img" aria-label="Yajur-Veda Sacred Yagya Banner">
+  <defs>
+    <linearGradient id="sky" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#09060F"/>
+      <stop offset="55%" stop-color="#1A0E17"/>
+      <stop offset="100%" stop-color="#2D1409"/>
+    </linearGradient>
+
+    <radialGradient id="agniGlow" cx="50%" cy="76%" r="44%">
+      <stop offset="0%" stop-color="#FFE082" stop-opacity="0.58"/>
+      <stop offset="32%" stop-color="#FF6F00" stop-opacity="0.32"/>
+      <stop offset="68%" stop-color="#B71C1C" stop-opacity="0.12"/>
+      <stop offset="100%" stop-color="#09060F" stop-opacity="0"/>
+    </radialGradient>
+
+    <radialGradient id="mandalaGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#FFB300" stop-opacity="0.22"/>
+      <stop offset="70%" stop-color="#FF6F00" stop-opacity="0.06"/>
+      <stop offset="100%" stop-color="#FF6F00" stop-opacity="0"/>
+    </radialGradient>
+
+    <linearGradient id="goldText" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#F59E0B"/>
+      <stop offset="35%" stop-color="#FEF08A"/>
+      <stop offset="50%" stop-color="#FFFFFF"/>
+      <stop offset="65%" stop-color="#FDE047"/>
+      <stop offset="100%" stop-color="#EA580C"/>
+    </linearGradient>
+
+    <linearGradient id="flameOuter" x1="0%" y1="100%" x2="0%" y2="0%">
+      <stop offset="0%" stop-color="#D84315"/>
+      <stop offset="55%" stop-color="#FF6D00"/>
+      <stop offset="100%" stop-color="#FFAB00" stop-opacity="0.75"/>
+    </linearGradient>
+
+    <linearGradient id="flameMid" x1="0%" y1="100%" x2="0%" y2="0%">
+      <stop offset="0%" stop-color="#FF6F00"/>
+      <stop offset="55%" stop-color="#FFC107"/>
+      <stop offset="100%" stop-color="#FFF176"/>
+    </linearGradient>
+
+    <linearGradient id="flameCore" x1="0%" y1="100%" x2="0%" y2="0%">
+      <stop offset="0%" stop-color="#FFD54F"/>
+      <stop offset="60%" stop-color="#FFFDE7"/>
+      <stop offset="100%" stop-color="#FFFFFF"/>
+    </linearGradient>
+
+    <linearGradient id="kundStone" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#8D4E2A"/>
+      <stop offset="100%" stop-color="#3E1E0F"/>
+    </linearGradient>
+
+    <filter id="softGlow" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="5" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+
+  <!-- Background sky -->
+  <rect width="1200" height="380" rx="16" fill="url(#sky)"/>
+  <rect width="1200" height="380" rx="16" fill="url(#agniGlow)">
+    <animate attributeName="opacity" values="0.82;1;0.88;0.96;0.82" dur="3.4s" repeatCount="indefinite"/>
+  </rect>
+
+  <!-- Subtle outer gold border -->
+  <rect x="2" y="2" width="1196" height="376" rx="15" fill="none" stroke="#F59E0B" stroke-opacity="0.32" stroke-width="1.5"/>
+
+  <!-- Twinkling Nakshatra stars -->
+  <g fill="#FDE68A">
+    <circle cx="110" cy="52" r="1.5"><animate attributeName="opacity" values="0.2;0.9;0.2" dur="3.2s" repeatCount="indefinite"/></circle>
+    <circle cx="215" cy="96" r="1.2"><animate attributeName="opacity" values="0.8;0.2;0.8" dur="4.1s" repeatCount="indefinite"/></circle>
+    <circle cx="310" cy="40" r="1.8"><animate attributeName="opacity" values="0.3;1;0.3" dur="2.9s" repeatCount="indefinite"/></circle>
+    <circle cx="158" cy="148" r="1.1"><animate attributeName="opacity" values="0.2;0.75;0.2" dur="3.8s" repeatCount="indefinite"/></circle>
+    <circle cx="92" cy="196" r="1.3"><animate attributeName="opacity" values="0.7;0.15;0.7" dur="4.5s" repeatCount="indefinite"/></circle>
+    <circle cx="890" cy="44" r="1.7"><animate attributeName="opacity" values="0.25;0.95;0.25" dur="3.6s" repeatCount="indefinite"/></circle>
+    <circle cx="985" cy="92" r="1.3"><animate attributeName="opacity" values="0.85;0.2;0.85" dur="2.7s" repeatCount="indefinite"/></circle>
+    <circle cx="1095" cy="60" r="1.6"><animate attributeName="opacity" values="0.3;0.9;0.3" dur="4.3s" repeatCount="indefinite"/></circle>
+    <circle cx="1042" cy="156" r="1.1"><animate attributeName="opacity" values="0.2;0.8;0.2" dur="3.1s" repeatCount="indefinite"/></circle>
+    <circle cx="1115" cy="204" r="1.4"><animate attributeName="opacity" values="0.75;0.2;0.75" dur="3.9s" repeatCount="indefinite"/></circle>
+  </g>
+
+  <!-- Slowly rotating Sacred Mandala behind the title & Yagya -->
+  <g transform="translate(600, 175)">
+    <circle r="155" fill="url(#mandalaGlow)"/>
+    <g opacity="0.28" stroke="#F59E0B" fill="none">
+      <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="55s" repeatCount="indefinite"/>
+      <circle r="138" stroke-width="1" stroke-dasharray="4 6"/>
+      <circle r="118" stroke-width="1.2"/>
+      <polygon points="0,-115 99,57 -99,57" stroke-width="1"/>
+      <polygon points="0,115 99,-57 -99,-57" stroke-width="1"/>
+      <polygon points="0,-96 83,48 -83,48" stroke-width="0.7" opacity="0.7"/>
+      <polygon points="0,96 83,-48 -83,-48" stroke-width="0.7" opacity="0.7"/>
+      <circle r="84" stroke-width="0.8" stroke-dasharray="2 8"/>
+    </g>
+    <g opacity="0.22" stroke="#FDE047" fill="none">
+      <animateTransform attributeName="transform" type="rotate" from="360" to="0" dur="42s" repeatCount="indefinite"/>
+      <circle r="152" stroke-width="0.8" stroke-dasharray="10 14"/>
+      <circle r="102" stroke-width="0.9" stroke-dasharray="3 9"/>
+    </g>
+  </g>
+
+  <!-- Drifting Sanskrit Sacred Syllables -->
+  <g font-family="Georgia, 'Noto Serif Devanagari', serif" fill="#FDE68A" text-anchor="middle">
+    <text x="190" y="210" font-size="22" opacity="0.16">ॐ<animate attributeName="opacity" values="0.10;0.28;0.10" dur="5s" repeatCount="indefinite"/></text>
+    <text x="1010" y="210" font-size="22" opacity="0.16">ॐ<animate attributeName="opacity" values="0.25;0.08;0.25" dur="5.4s" repeatCount="indefinite"/></text>
+    <text x="270" y="285" font-size="16" opacity="0.20">स्वाहा<animate attributeName="opacity" values="0.12;0.34;0.12" dur="4.2s" repeatCount="indefinite"/></text>
+    <text x="930" y="285" font-size="16" opacity="0.20">स्वाहा<animate attributeName="opacity" values="0.30;0.12;0.30" dur="4.6s" repeatCount="indefinite"/></text>
+  </g>
+
+  <!-- Title & Epigraph -->
+  <text x="600" y="102" text-anchor="middle" font-family="Georgia, 'Noto Serif Devanagari', serif" font-size="24" fill="#FDE047" letter-spacing="4" opacity="0.92">
+    यजुर्वेद
+  </text>
+  <text x="600" y="160" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="56" font-weight="700" fill="url(#goldText)" letter-spacing="8" filter="url(#softGlow)">
+    YAJUR-VEDA
+  </text>
+  <text x="600" y="192" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="14" fill="#FDE68A" letter-spacing="3.5" opacity="0.82">
+    SACRED WISDOM · AUTONOMOUS AI · OPEN SOURCE
+  </text>
+
+  <!-- Horizon / Sacred Ground -->
+  <line x1="120" y1="342" x2="1080" y2="342" stroke="#F59E0B" stroke-opacity="0.35" stroke-width="1"/>
+
+  <!-- Left Meditating Rishi Silhouette -->
+  <g transform="translate(415, 294)" fill="#241008" stroke="#F59E0B" stroke-opacity="0.45" stroke-width="1.2">
+    <circle cx="0" cy="-22" r="10"/>
+    <path d="M-24,44 C-24,18 -14,2 0,2 C14,2 24,18 24,44 Z"/>
+    <ellipse cx="0" cy="44" rx="34" ry="8"/>
+    <path d="M12,18 Q28,16 38,8" fill="none" stroke="#FBBF24" stroke-opacity="0.7" stroke-width="2" stroke-linecap="round"/>
+  </g>
+
+  <!-- Right Meditating Rishi Silhouette -->
+  <g transform="translate(785, 294)" fill="#241008" stroke="#F59E0B" stroke-opacity="0.45" stroke-width="1.2">
+    <circle cx="0" cy="-22" r="10"/>
+    <path d="M-24,44 C-24,18 -14,2 0,2 C14,2 24,18 24,44 Z"/>
+    <ellipse cx="0" cy="44" rx="34" ry="8"/>
+    <path d="M-12,18 Q-28,16 -38,8" fill="none" stroke="#FBBF24" stroke-opacity="0.7" stroke-width="2" stroke-linecap="round"/>
+  </g>
+
+  <!-- Side Oil Diyas -->
+  <g transform="translate(300, 330)">
+    <path d="M-16,0 Q0,12 16,0 Z" fill="#8D4E2A" stroke="#F59E0B" stroke-opacity="0.6"/>
+    <path d="M0,0 C-7,-10 -3,-20 0,-26 C3,-20 7,-10 0,0 Z" fill="url(#flameMid)">
+      <animateTransform attributeName="transform" type="scale" values="1,1;0.94,1.1;1.04,0.92;1,1" dur="1.4s" repeatCount="indefinite"/>
+    </path>
+  </g>
+  <g transform="translate(900, 330)">
+    <path d="M-16,0 Q0,12 16,0 Z" fill="#8D4E2A" stroke="#F59E0B" stroke-opacity="0.6"/>
+    <path d="M0,0 C-7,-10 -3,-20 0,-26 C3,-20 7,-10 0,0 Z" fill="url(#flameMid)">
+      <animateTransform attributeName="transform" type="scale" values="1,1;1.05,0.94;0.95,1.12;1,1" dur="1.6s" repeatCount="indefinite"/>
+    </path>
+  </g>
+
+  <!-- Sacred Agni Fire rising from the Havan Kund -->
+  <g transform="translate(600, 304)" filter="url(#softGlow)">
+    <!-- Outer flickering flame -->
+    <path d="M-54,0 C-60,-34 -36,-54 -22,-78 C-14,-54 -6,-62 0,-108 C12,-66 20,-56 26,-82 C40,-56 62,-32 54,0 Z" fill="url(#flameOuter)">
+      <animate attributeName="d" dur="1.8s" repeatCount="indefinite"
+        values="M-54,0 C-60,-34 -36,-54 -22,-78 C-14,-54 -6,-62 0,-108 C12,-66 20,-56 26,-82 C40,-56 62,-32 54,0 Z;
+                M-52,0 C-64,-38 -32,-60 -18,-86 C-10,-52 -2,-68 4,-116 C16,-70 26,-52 32,-76 C44,-52 58,-30 52,0 Z;
+                M-56,0 C-56,-30 -40,-50 -26,-72 C-16,-58 -8,-58 -4,-102 C10,-62 18,-62 22,-88 C36,-60 64,-36 56,0 Z;
+                M-54,0 C-60,-34 -36,-54 -22,-78 C-14,-54 -6,-62 0,-108 C12,-66 20,-56 26,-82 C40,-56 62,-32 54,0 Z"/>
+    </path>
+    <!-- Middle golden flame -->
+    <path d="M-36,0 C-40,-24 -22,-42 -12,-58 C-6,-42 0,-50 2,-84 C10,-52 16,-44 20,-62 C30,-42 40,-22 36,0 Z" fill="url(#flameMid)">
+      <animate attributeName="d" dur="1.4s" repeatCount="indefinite"
+        values="M-36,0 C-40,-24 -22,-42 -12,-58 C-6,-42 0,-50 2,-84 C10,-52 16,-44 20,-62 C30,-42 40,-22 36,0 Z;
+                M-34,0 C-42,-28 -18,-46 -8,-66 C-4,-40 2,-56 6,-92 C14,-56 20,-40 24,-56 C32,-38 38,-20 34,0 Z;
+                M-38,0 C-36,-20 -24,-38 -14,-54 C-8,-44 -2,-46 -2,-78 C8,-48 14,-48 18,-66 C26,-44 42,-26 38,0 Z;
+                M-36,0 C-40,-24 -22,-42 -12,-58 C-6,-42 0,-50 2,-84 C10,-52 16,-44 20,-62 C30,-42 40,-22 36,0 Z"/>
+    </path>
+    <!-- Inner white-gold core -->
+    <path d="M-20,0 C-22,-18 -10,-32 0,-56 C10,-32 22,-18 20,0 Z" fill="url(#flameCore)">
+      <animate attributeName="d" dur="1.1s" repeatCount="indefinite"
+        values="M-20,0 C-22,-18 -10,-32 0,-56 C10,-32 22,-18 20,0 Z;
+                M-18,0 C-24,-22 -8,-38 2,-64 C12,-36 20,-20 18,0 Z;
+                M-20,0 C-22,-18 -10,-32 0,-56 C10,-32 22,-18 20,0 Z"/>
+    </path>
+  </g>
+
+  <!-- Stepped Vedic Havan Kund (Yagya Altar) -->
+  <g transform="translate(600, 304)">
+    <polygon points="-76,0 76,0 64,14 -64,14" fill="url(#kundStone)" stroke="#F59E0B" stroke-opacity="0.55" stroke-width="1"/>
+    <polygon points="-92,14 92,14 82,26 -82,26" fill="url(#kundStone)" stroke="#F59E0B" stroke-opacity="0.45" stroke-width="1"/>
+    <polygon points="-108,26 108,26 100,38 -100,38" fill="#4A2110" stroke="#F59E0B" stroke-opacity="0.38" stroke-width="1"/>
+  </g>
+
+  <!-- Rising Golden Embers -->
+  <g fill="#FDE047">
+    <circle cx="570" cy="250" r="2.2">
+      <animate attributeName="cy" values="290;110" dur="3.6s" repeatCount="indefinite"/>
+      <animate attributeName="cx" values="570;548;564" dur="3.6s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0;1;0" dur="3.6s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="628" cy="255" r="2.0">
+      <animate attributeName="cy" values="290;120" dur="3.1s" begin="0.8s" repeatCount="indefinite"/>
+      <animate attributeName="cx" values="628;650;636" dur="3.1s" begin="0.8s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0;1;0" dur="3.1s" begin="0.8s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="600" cy="240" r="2.4">
+      <animate attributeName="cy" values="285;95" dur="4.2s" begin="1.4s" repeatCount="indefinite"/>
+      <animate attributeName="cx" values="600;612;590" dur="4.2s" begin="1.4s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0;1;0" dur="4.2s" begin="1.4s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="585" cy="260" r="1.6">
+      <animate attributeName="cy" values="292;140" dur="2.9s" begin="2.1s" repeatCount="indefinite"/>
+      <animate attributeName="cx" values="585;562;575" dur="2.9s" begin="2.1s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0;0.9;0" dur="2.9s" begin="2.1s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="615" cy="260" r="1.8">
+      <animate attributeName="cy" values="292;130" dur="3.8s" begin="0.4s" repeatCount="indefinite"/>
+      <animate attributeName="cx" values="615;642;628" dur="3.8s" begin="0.4s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0;0.95;0" dur="3.8s" begin="0.4s" repeatCount="indefinite"/>
+    </circle>
+  </g>
+</svg>

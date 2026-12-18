@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 36" width="1200" height="36" role="img" aria-label="Sacred Gold Divider">
+  <defs>
+    <linearGradient id="divLine" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#F59E0B" stop-opacity="0"/>
+      <stop offset="35%" stop-color="#F59E0B" stop-opacity="0.7"/>
+      <stop offset="50%" stop-color="#FEF08A" stop-opacity="1"/>
+      <stop offset="65%" stop-color="#F59E0B" stop-opacity="0.7"/>
+      <stop offset="100%" stop-color="#F59E0B" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <line x1="60" y1="20" x2="565" y2="20" stroke="url(#divLine)" stroke-width="1.5"/>
+  <line x1="635" y1="20" x2="1140" y2="20" stroke="url(#divLine)" stroke-width="1.5"/>
+  <!-- Tiny pulsing central Agni diya -->
+  <g transform="translate(600, 22)">
+    <path d="M-14,0 Q0,9 14,0 Z" fill="#8D4E2A" stroke="#F59E0B" stroke-width="0.9"/>
+    <path d="M0,0 C-5,-7 -2,-14 0,-18 C2,-14 5,-7 0,0 Z" fill="#FFC107">
+      <animateTransform attributeName="transform" type="scale" values="1,1;0.92,1.15;1.05,0.9;1,1" dur="1.5s" repeatCount="indefinite"/>
+    </path>
+    <circle cx="0" cy="-7" r="2.2" fill="#FFFFFF" opacity="0.9"/>
+  </g>
+</svg>
